@@ -7,13 +7,14 @@
   <meta name="description" content="360° tiny planets, music production, and indie web apps by @360misc." />
   <style>
     :root {
-      --bg: #0e1117;
-      --card: #181c26;
-      --card-hover: #222838;
-      --border: #2a3142;
-      --text: #f3f4f6;
-      --muted: #9ca3af;
-      --accent: #38bdf8;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --card-hover: #f0f7ff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent: #0284c7;
+      --shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
     }
 
     * {
@@ -24,7 +25,7 @@
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: radial-gradient(circle at top, #172033 0%, var(--bg) 55%);
+      background: radial-gradient(circle at top, #e0f2fe 0%, var(--bg) 55%);
       color: var(--text);
       min-height: 100vh;
       display: flex;
@@ -44,15 +45,16 @@
       height: 88px;
       border-radius: 50%;
       margin: 0 auto 14px;
-      background: linear-gradient(135deg, #38bdf8, #818cf8);
+      background: linear-gradient(135deg, #0284c7, #6366f1);
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 800;
       font-size: 1.25rem;
       letter-spacing: -0.02em;
-      color: #0e1117;
-      border: 3px solid rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 3px solid #ffffff;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.22);
     }
 
     h1 {
@@ -93,13 +95,15 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 15px 18px;
-      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
     }
 
     a.link-card:hover {
       background: var(--card-hover);
       border-color: var(--accent);
       transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(2, 132, 199, 0.1);
     }
 
     a.link-card:active {
@@ -158,53 +162,6 @@
     <h1>@360misc</h1>
     <p class="bio">360° tiny planets, music production &amp; indie web apps</p>
 
-    <div class="section-label">Web Apps &amp; Games</div>
-    <nav class="links">
-      <a class="link-card" href="https://mickbrooke.github.io/EmmerWord/" target="_blank" rel="noopener noreferrer">
-        <span class="link-left">
-          <span class="icon">🧩</span>
-          <span>
-            <span class="link-title">EmmerWord</span>
-            <span class="link-sub">Themed word puzzle game</span>
-          </span>
-        </span>
-        <span class="arrow">→</span>
-      </a>
-
-      <a class="link-card" href="https://mickbrooke.github.io/wordy/" target="_blank" rel="noopener noreferrer">
-        <span class="link-left">
-          <span class="icon">🔤</span>
-          <span>
-            <span class="link-title">Wordy</span>
-            <span class="link-sub">4×4 word grid swipe game</span>
-          </span>
-        </span>
-        <span class="arrow">→</span>
-      </a>
-
-      <a class="link-card" href="https://mickbrooke.github.io/brookies-lucky-777/" target="_blank" rel="noopener noreferrer">
-        <span class="link-left">
-          <span class="icon">🎰</span>
-          <span>
-            <span class="link-title">Brookie's Lucky 777</span>
-            <span class="link-sub">Classic British fruit machine simulator</span>
-          </span>
-        </span>
-        <span class="arrow">→</span>
-      </a>
-
-      <a class="link-card" href="https://mickbrooke.github.io/grooveStudio/" target="_blank" rel="noopener noreferrer">
-        <span class="link-left">
-          <span class="icon">🎛️</span>
-          <span>
-            <span class="link-title">GrooveStudio</span>
-            <span class="link-sub">16-step drum machine &amp; synth engine</span>
-          </span>
-        </span>
-        <span class="arrow">→</span>
-      </a>
-    </nav>
-
     <div class="section-label">Channels</div>
     <nav class="links">
       <a class="link-card" href="https://soundcloud.com/360misc" target="_blank" rel="noopener noreferrer">
@@ -246,6 +203,53 @@
           <span>
             <span class="link-title">GitHub</span>
             <span class="link-sub">Source code &amp; full project list</span>
+          </span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+    </nav>
+
+    <div class="section-label">Web Apps &amp; Games</div>
+    <nav class="links">
+      <a class="link-card" href="https://mickbrooke.github.io/EmmerWord/" target="_blank" rel="noopener noreferrer">
+        <span class="link-left">
+          <span class="icon">🧩</span>
+          <span>
+            <span class="link-title">EmmerWord</span>
+            <span class="link-sub">Themed word puzzle game</span>
+          </span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-card" href="https://mickbrooke.github.io/wordy/" target="_blank" rel="noopener noreferrer">
+        <span class="link-left">
+          <span class="icon">🔤</span>
+          <span>
+            <span class="link-title">Wordy</span>
+            <span class="link-sub">4×4 word grid swipe game</span>
+          </span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-card" href="https://mickbrooke.github.io/brookies-lucky-777/" target="_blank" rel="noopener noreferrer">
+        <span class="link-left">
+          <span class="icon">🎰</span>
+          <span>
+            <span class="link-title">Brookie's Lucky 777</span>
+            <span class="link-sub">Classic British fruit machine simulator</span>
+          </span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-card" href="https://mickbrooke.github.io/grooveStudio/" target="_blank" rel="noopener noreferrer">
+        <span class="link-left">
+          <span class="icon">🎛️</span>
+          <span>
+            <span class="link-title">GrooveStudio</span>
+            <span class="link-sub">16-step drum machine &amp; synth engine</span>
           </span>
         </span>
         <span class="arrow">→</span>
