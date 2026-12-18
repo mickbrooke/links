@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@360misc | Links</title>
+  <meta name="description" content="360° tiny planets, music production, and indie web apps by @360misc." />
+  <style>
+    :root {
+      --bg: #0e1117;
+      --card: #181c26;
+      --card-hover: #222838;
+      --border: #2a3142;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #172033 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 40px 18px 60px;
+      line-height: 1.5;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      margin: 0 auto 14px;
+      background: linear-gradient(135deg, #38bdf8, #818cf8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+      color: #0e1117;
+      border: 3px solid rgba(255, 255, 255, 0.12);
+    }
+
+    h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .bio {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 6px 0 28px;
+    }
+
+    .section-label {
+      text-align: left;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 22px 4px 10px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    a.link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 18px;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    a.link-card:hover {
+      background: var(--card-hover);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    a.link-card:active {
+      transform: scale(0.99);
+    }
+
+    .link-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+    }
+
+    .icon {
+      font-size: 1.25rem;
+      width: 26px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .link-title {
+      font-size: 0.96rem;
+      font-weight: 600;
+      display: block;
+    }
+
+    .link-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+      display: block;
+    }
+
+    .arrow {
+      color: var(--muted);
+      font-size: 1rem;
+      transition: transform 0.15s ease, color 0.15s ease;
+    }
+
+    a.link-card:hover .arrow {
+      color: var(--accent);
+      transform: translateX(3px);
+    }
+
+    footer {
+      margin-top: 38px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <!-- Replace this div with <img src="avatar.jpg" alt="@360misc" class="avatar" style="object-fit: cover;" /> if you want a profile photo -->
+    <div class="avatar">360°</div>
+
+    <h1>@360misc</h1>
+    <p class="bio">360° tiny planets, music production &amp; indie web apps</p>
+
+    <div class="section-label">Web Apps &amp; Games</div>
+    <nav class="links">
+      <a class="link-card" href="https://mickbrooke.github.io/wordy/" target="_blank" rel="noopener noreferrer">
+        <span class="link-left">
+          <span class="icon">🔤</span>
+          <span>
+            <span class="link-title">Wordy</span>
+            <span class="link-sub">4×4 word grid swipe game</span>
+          </span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-card" href="https://mickbrooke.github.io/brookies-lucky-777/" target="_blank" rel="noopener noreferrer">
+        <span class="link-left">
+          <span class="icon">🎰</span>
+          <span>
+            <span class="link-title">Brookie's Lucky 777</span>
+            <span class="link-sub">Classic British fruit machine simulator</span>
+          </span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-card" href="https://mickbrooke.github.io/grooveStudio/" target="_blank" rel="noopener noreferrer">
+        <span class="link-left">
+          <span class="icon">🎛️</span>
+          <span>
+            <span class="link-title">GrooveStudio</span>
+            <span class="link-sub">16-step drum machine &amp; synth engine</span>
+          </span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+    </nav>
+
+    <div class="section-label">Channels</div>
+    <nav class="links">
+      <a class="link-card" href="https://soundcloud.com/360misc" target="_blank" rel="noopener noreferrer">
+        <span class="link-left">
+          <span class="icon">🎵</span>
+          <span>
+            <span class="link-title">SoundCloud</span>
+            <span class="link-sub">Synth-pop, lofi &amp; ska tracks</span>
+          </span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-card" href="https://www.instagram.com/360misc/" target="_blank" rel="noopener noreferrer">
+        <span class="link-left">
+          <span class="icon">📸</span>
+          <span>
+            <span class="link-title">Instagram</span>
+            <span class="link-sub">360° street art &amp; tiny planets</span>
+          </span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-card" href="https://www.youtube.com/@360misc" target="_blank" rel="noopener noreferrer">
+        <span class="link-left">
+          <span class="icon">▶️</span>
+          <span>
+            <span class="link-title">YouTube</span>
+            <span class="link-sub">Reels, 360° views &amp; clips</span>
+          </span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-card" href="https://github.com/mickbrooke" target="_blank" rel="noopener noreferrer">
+        <span class="link-left">
+          <span class="icon">💻</span>
+          <span>
+            <span class="link-title">GitHub</span>
+            <span class="link-sub">Source code &amp; full project list</span>
+          </span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+    </nav>
+
+    <footer>
+      © 2026 @360misc
+    </footer>
+  </main>
+</body>
+</html>
